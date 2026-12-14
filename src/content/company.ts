@@ -38,7 +38,7 @@ export const salons = [
   },
   {
     city: "Budapest",
-    address: "1044. Budapest, Garam u 3. (Tesco Úzletház)",
+    address: "1044. Budapest, Garam u 3. (Tesco Üzletház)",
     hours: [
       ["H – P", "09:00 – 17:00"],
       ["SZO", "08:00 – 12:00"],

@@ -29,7 +29,7 @@ const look: Record<string, { image: string; alt: string; disc: string; bg: strin
     chips: ["Bejárónőszolgálat", "Nagytakarítás", "Függöny- és szőnyegtisztítás"],
   },
   office: {
-    image: "/img/hero/office.webp",
+    image: "/img/hero/office-2.webp",
     alt: "Mosolygó takarító egyenruhában",
     disc: "#C9A15F",
     bg: "#F6F1E8",

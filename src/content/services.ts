@@ -56,7 +56,7 @@ export const services: Service[] = [
           {
             t: "steps",
             items: [
-              "Online vagy telefonos jelentkezésekor kollégánk felveszi adatit, rögzíti igényeit és egy egyeztetett időpontban felkeresi Önt otthonában. Ekkor pontos feladatlisát készít az Ön által elmondottak és a lakás, ill. ház specialitásainak megfelelően. Kiszámítja azt, hogy mennyi idő alatt végezhető el az adott **tisztítási** feladatsor.",
+              "Online vagy telefonos jelentkezésekor kollégánk felveszi adatait, rögzíti igényeit és egy egyeztetett időpontban felkeresi Önt otthonában. Ekkor pontos feladatlistát készít az Ön által elmondottak és a lakás, ill. ház specialitásainak megfelelően. Kiszámítja azt, hogy mennyi idő alatt végezhető el az adott **tisztítási** feladatsor.",
               "Ön megadja, hogy a hét mely napján vagy napjain kívánja igénybe venni **takarító** szolgáltatásunkat, ill. milyen típusú személy delegálását tartaná a legmegfelelőbbnek.",
               "Ezen információk alapján pontos árat határozunk meg, melyet a továbbiakban választásának megfelelően akár alkalmanként, akár havi elszámolásban, készpénzzel vagy átutalással rendezhet.",
               "Ezután kiválasztjuk alkalmazottaink közül az Önnek leginkább megfelelőt, akit az első **takarítási** alkalommal cégünk képviselője elvisz bemutatni Önnek, végigkíséri a házon és a nyomtatott feladatlistát szem előtt tartva, elmagyarázza a korábban átbeszélt részletes teendőket, kizárva ezzel bármilyen tévedés vagy félreeértés lehetőségét.",
@@ -147,7 +147,7 @@ export const services: Service[] = [
           },
           {
             t: "p",
-            text: "Teljes biztonságban érezheti magát, hiszen a lista alapján folyamatosan ellenőrízzük alkalmazottaink munkáját. Ha eltérést tapasztaln és azt a bejárónő távozása után 12 órán belül bejelenti, azonnal kiszállunk a helyszínre és **díjmentesen** javítjuk az esetleges hibát. Munkatársainkra a nap minden szakaszában számíthat - akkor megyünk, mikor Önnek a legmegfelelőbb.",
+            text: "Teljes biztonságban érezheti magát, hiszen a lista alapján folyamatosan ellenőrízzük alkalmazottaink munkáját. Ha eltérést tapasztal és azt a bejárónő távozása után 12 órán belül bejelenti, azonnal kiszállunk a helyszínre és **díjmentesen** javítjuk az esetleges hibát. Munkatársainkra a nap minden szakaszában számíthat - akkor megyünk, mikor Önnek a legmegfelelőbb.",
           },
           { t: "h2", text: "Koncentráljon az igazán fontos dolgokra, a takarítást bízza csak ránk!" },
           { t: "prices", rows: [["Óradíjunk", "3.300 Ft - 3.800 Ft+áfa / Óra"]] },
@@ -280,7 +280,7 @@ export const services: Service[] = [
     h1: "Irodatakarítás és szállodai takarítás",
     description:
       "Irodatakarítás és szállodai takarítás láthatatlanul, a munkavégzés zavarása nélkül. Két napon belül árajánlat, napi–heti–havi feladatlista, csoportvezetői ellenőrzés.",
-    short: "Kifogástalan tisztaságot varázsolunk az épülebe minden követelménynek eleget téve...",
+    short: "Kifogástalan tisztaságot varázsolunk az épületbe minden követelménynek eleget téve...",
     color: "#8C6A3C",
     colorSoft: "#F2ECE2",
     phone: "+36 20 433 2780",
@@ -930,7 +930,7 @@ export const services: Service[] = [
     blocks: [
       {
         t: "lead",
-        text: "Sokan és egyre többen küzdünk allergiával a penészgombáktól, poratkáktól, melyek gyakran előfordulnak lakásunkban. Ahelyett, hogy folyamatosan gyógyszereket szednénk, célravezetőbb és egészségünk fenntartását messze jobban szolgálja lakásunk minden részeletének fertőtlenítése. Ennek egyik legkorszerűbb és leghatásosabb módja lehet az ózonnal történő fertőtlenítés.",
+        text: "Sokan és egyre többen küzdünk allergiával a penészgombáktól, poratkáktól, melyek gyakran előfordulnak lakásunkban. Ahelyett, hogy folyamatosan gyógyszereket szednénk, célravezetőbb és egészségünk fenntartását messze jobban szolgálja lakásunk minden részletének fertőtlenítése. Ennek egyik legkorszerűbb és leghatásosabb módja lehet az ózonnal történő fertőtlenítés.",
       },
       { t: "h2", text: "Mi is az ózon?" },
       {
@@ -965,7 +965,7 @@ export const services: Service[] = [
       { t: "h3", text: "Biztonság" },
       {
         t: "callout",
-        text: "Mivel az ózon a klór 600-3000 szeresével fertőtlenít, a kezelés előtt a kisálatokat, növényeket el kell távolítani!\nA lakást el kell hagyni és biztosítani hogy a fertőtlenítés alatt senki ne juthasson be!\nA helyiség berendezésében semmilyen kárt nem tesz!",
+        text: "Mivel az ózon a klór 600-3000 szeresével fertőtlenít, a kezelés előtt a kisállatokat, növényeket el kell távolítani!\nA lakást el kell hagyni és biztosítani hogy a fertőtlenítés alatt senki ne juthasson be!\nA helyiség berendezésében semmilyen kárt nem tesz!",
       },
     ],
     subpages: [],

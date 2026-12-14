@@ -44,5 +44,5 @@ npm run build && npm start
 2. Az akciók oldalon (`/ruhatisztitas/akcios-ajanlataink`) **2021-ben lejárt akciók** vannak – frissíteni vagy törölni kell.
 3. CleanOzone-hoz nem volt árlista az eredeti oldalon.
 4. Impresszum: a tárhelyszolgáltató adatait az új hosztinghoz kell igazítani.
-5. Az eredeti szövegek elírásai szándékosan maradtak meg (pl. „épülebe”) – az ügyféllel egyeztetni.
+5. Az eredeti szövegek egyértelmű elírásait javítottuk (pl. „épülebe” → „épületbe”, „kisálatokat” → „kisállatokat”, „Úzletház” → „Üzletház”) – a teljes szöveg lektorálása még hátravan.
 6. A főoldal saját szövegei (hero alcím, rendelés lépései, „2008 óta…”) újak – jóváhagyatni.

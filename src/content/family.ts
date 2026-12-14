@@ -9,7 +9,7 @@ export function familyLinks(current?: ServiceKey) {
     label: s.brand,
     note: s.name,
     short: s.short.replace(/\.\.\.$/, "").replace(/\n/g, " "),
-    image: `/img/hero/${s.key}.webp`,
+    image: s.key === "office" ? "/img/hero/office-2.webp" : `/img/hero/${s.key}.webp`,
     color: themes[s.key].accent,
     key: s.key,
     current: s.key === current,

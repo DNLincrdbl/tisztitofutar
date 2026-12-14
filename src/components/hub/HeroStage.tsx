@@ -2,6 +2,8 @@
 
 import Image from "next/image";
 import Link from "next/link";
+import { BrandMark } from "../BrandMark";
+import type { LogoKey } from "@/content/logos";
 import { useEffect, useId, useRef, useState } from "react";
 import {
   AnimatePresence,
@@ -243,7 +245,7 @@ export function HeroStage({ slides }: { slides: Slide[] }) {
           </motion.div>
 
           {/* person */}
-          <div className="absolute inset-x-0 bottom-0 mx-auto h-[94%] w-[min(78vw,30rem)]">
+          <div className="absolute inset-x-0 bottom-0 mx-auto h-[94%] w-[min(92vw,40rem)]">
             <AnimatePresence initial={false}>
               <Person key={s.key} s={s} priority={i === 0} />
             </AnimatePresence>
@@ -360,13 +362,10 @@ export function HeroStage({ slides }: { slides: Slide[] }) {
                           />
                         </motion.span>
                       )}
-                      <span
-                        className={`relative hidden h-8 w-8 shrink-0 overflow-hidden rounded-full transition-[box-shadow] sm:block ${on ? "ring-2 ring-white/70" : ""}`}
-                        style={{ background: sl.disc }}
-                        aria-hidden="true"
-                      >
-                        <Image src={sl.image} alt="" fill sizes="32px" className="object-cover object-top" />
-                      </span>
+                      <BrandMark
+                        k={sl.key as LogoKey}
+                        className={`hidden h-8 w-8 shrink-0 rounded-full transition-[box-shadow,transform] duration-300 sm:block ${on ? "ring-2 ring-white/70" : ""}`}
+                      />
                       <span className="pl-2 sm:pl-0">{sl.brand}</span>
                     </button>
                   );
