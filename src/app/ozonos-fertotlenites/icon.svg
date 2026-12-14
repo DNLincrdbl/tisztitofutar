@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <circle cx="32" cy="32" r="32" fill="#3AA5AE"/>
+  <path d="M-2 42 C 14 32, 26 50, 40 40 S 60 32, 68 38" fill="none" stroke="#C25AA8" stroke-opacity=".8" stroke-width="2.4" stroke-linecap="round"/>
+  <path d="M-2 48 C 16 41, 28 57, 44 47 S 62 41, 68 45" fill="none" stroke="#fff" stroke-opacity=".4" stroke-width="1.8" stroke-linecap="round"/>
+  <text x="29" y="45" text-anchor="middle" fill="#fff" font-family="Georgia, 'Times New Roman', serif" font-size="36">O</text>
+  <text x="46" y="50" fill="#fff" font-family="Georgia, 'Times New Roman', serif" font-size="15">3</text>
+</svg>
